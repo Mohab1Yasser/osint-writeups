@@ -12,7 +12,7 @@
 ## Investigation & Methodology
 1. **Step 1 – Search for colorful sidewalk in Korea:**
    * Tool used: Google Search
-   * Finding: the same colors in some photos and name this street
+   * Finding: the same colors in some photos and name this street(Hongdae)
 2. **Step 2 – Finding this street in Google map and Grocery store:**
    * Tool used: Google map
    * Finding: كيف ربطت المعلومة السابقة بالنتيجة التالية
