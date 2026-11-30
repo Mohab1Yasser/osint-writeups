@@ -18,7 +18,7 @@
    * Finding: كيف ربطت المعلومة السابقة بالنتيجة التالية
 
 ## Visual Evidence
-[Evidence Description](Sidewalk.jpg)
+[Sidewalk form google research](Sidewalk.jpg)
 
 ## Final Answer
 <details>
