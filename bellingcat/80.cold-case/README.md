@@ -18,7 +18,7 @@
    * Finding: كيف ربطت المعلومة السابقة بالنتيجة التالية
 
 ## Visual Evidence
-[Evidence Description](bellingcat/80.cold-case/Sidewalk.jpg)
+[Evidence Description](Sidewalk.jpg)
 
 ## Final Answer
 <details>
